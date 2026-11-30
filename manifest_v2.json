@@ -1,0 +1,47 @@
+{
+  "item": {
+    "id": "979831798173",
+    "restype": "watchface",
+    "name": "赤刻",
+    "description": "### 玩法\n- 红色时分数字会轻微跳动。轻点任意红色数字，让这一位加快跳动。\n- 迅速连点顶部红色灯芯三下，在亮银、枪灰、黑色和象牙白四款骨架间切换。熄屏只显示红色时分。\n- **退出或更换**：表盘没有需要退出的互动模式。直接长按屏幕进入系统表盘选择。\n\n### How to play\n- The red hour and minute digits bounce. Tap a red digit to speed up its motion.\n- Tap the red core at the top three times quickly to cycle through bright silver, gunmetal, black, and ivory frames. The always-on display shows only the red time.\n- **Switch watch faces:** There is no interaction mode to exit. Touch and hold the screen to open the system watch-face picker.\n\n### 售后支持 / Support\n任何体验问题以及意见都可以联系我。安装或使用遇到问题时，欢迎私信 Kidming，附上手环完整型号和问题截图，我会帮你排查。\n\nPlease message Kidming with any issues or feedback. For installation or usage problems, include your exact band model and a screenshot so I can help.",
+    "preview": [
+      "media/赤刻-01-三击换骨架-动态演示.webp",
+      "media/赤刻-02-点击数字加速-动态演示.webp",
+      "media/赤刻-03-纯时间熄屏-动态演示.webp"
+    ],
+    "icon": "media/icon.webp",
+    "cover": "media/cover.jpg",
+    "author": [
+      {
+        "name": "914173667",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "0.9.0",
+      "file_name": "downloads/赤刻.bin",
+      "versionCode": 2304
+    },
+    "xmb10nfc": {
+      "version": "0.9.0",
+      "file_name": "downloads/赤刻.bin",
+      "versionCode": 2304
+    },
+    "xmb11": {
+      "version": "0.9.0",
+      "file_name": "downloads/赤刻.bin",
+      "versionCode": 2304
+    },
+    "xmb11nfc": {
+      "version": "0.9.0",
+      "file_name": "downloads/赤刻.bin",
+      "versionCode": 2304
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
